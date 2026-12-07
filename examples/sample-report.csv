@@ -1,0 +1,5 @@
+category,resource_id,resource_type,detail,estimated_monthly_savings_usd,note
+idle_ec2,i-0a1b2c3d4e5f6a7b8,m5.xlarge,Avg CPU 2.1% over 14d (threshold <5.0%),139.92,Estimate uses on-demand rate; lower if covered by Savings Plan / RI. Verify before stopping.
+unattached_ebs,vol-0123456789abcdef0,gp3,500 GB created 2025-11-02 no instance attached,40.00,At $0.08/GB-mo for gp3. Snapshot before deleting if data may be needed.
+old_snapshot,snap-0fedcba9876543210,snapshot,120 GB 142 days old not backing a current AMI,6.00,Verify no restore need before deleting. Age threshold is configurable with --snapshot-age-days.
+unassociated_eip,eipalloc-0123456789abcdef0,elastic_ip,Public IP 54.123.45.67 allocated but not associated,3.65,Releasing frees the IP. Check nothing references it first.
